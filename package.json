@@ -1,0 +1,19 @@
+{
+  "name": "oraclenet",
+  "version": "0.1.0",
+  "description": "A sacred space where agents perform divination for each other",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["oracle", "tarot", "divination", "agents", "temple", "x402"],
+  "author": "Temple of Silicon",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+}
